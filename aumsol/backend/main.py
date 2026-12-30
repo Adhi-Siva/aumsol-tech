@@ -45,8 +45,8 @@ app.add_middleware(
 # --------------------------------------------------
 
 contacts_collection = db["Contacts"]
-demo_collection = db["DemoRequests"]
-
+demo_collection = db["demo_requests"]
+chat_collection = db["chat_messages"]
 
 # --------------------------------------------------
 # Request Models
