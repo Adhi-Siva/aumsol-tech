@@ -9,7 +9,7 @@ from pydantic import BaseModel
 from pymongo.errors import PyMongoError
 
 from database import db, test_connection
-from chat import router as chat_router
+import chat
 
 
 # --------------------------------------------------
@@ -161,4 +161,4 @@ def create_demo_request(demo: DemoRequest):
 # Existing AUMI Chatbot API
 # --------------------------------------------------
 
-app.include_router(chat_router)
+app.include_router(chat.router)
