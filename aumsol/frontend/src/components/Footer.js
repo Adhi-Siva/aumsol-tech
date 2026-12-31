@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-slate-500 sm:flex-row">
-          <p>© {new Date().getFullYear()} {CONTACT.company}. Founded by {CONTACT.founder}. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} {CONTACT.company}. All rights reserved.</p>
           <div className="flex gap-6">
             <Link to="/privacy" className="hover:text-gold">Privacy</Link>
             <Link to="/terms" className="hover:text-gold">Terms</Link>

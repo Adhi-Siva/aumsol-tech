@@ -5,8 +5,8 @@ import {
 export const CONTACT = {
   company: "AUM Sol Corp",
   tagline: "A Unite for Multiple Solutions",
-  phone: "+91-9952842808",
-  email: "r.hari@aumsolcorp.com",
+  phone: "+91-99528-42808",
+  email: "hari.r@aumsolcorp.com",
   founder: "Hariharasubramanian R",
   logo: "/logo.png",
 };
@@ -15,7 +15,7 @@ export const PRODUCTS = [
   {
     slug: "aum-atm",
     icon: Landmark,
-    name: "AUM Unified ATM",
+    name: "AUM Pay",
     tagline: "Cardless Banking",
     short: "Cardless, cloud-native cash withdrawal without limits.",
     headline: ["Banking Without Cards.", "Without Limits."],
@@ -98,7 +98,7 @@ export const PRODUCTS = [
   {
     slug: "aum-pay",
     icon: QrCode,
-    name: "AUM Pay",
+    name: "AUM UQR",
     tagline: "Unified QR Payments",
     short: "One QR for every payment — instant, unified, effortless.",
     headline: ["One QR.", "Every Payment."],
