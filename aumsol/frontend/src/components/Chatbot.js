@@ -18,7 +18,7 @@ export default function Chatbot() {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [messages, setMessages] = useState([
-    { role: "assistant", content: "Hi! I'm Aum Ai, your AUM Sol Corp assistant. Ask me about our products, services, or request a demo." },
+    { role: "assistant", content: "Hi! I'm AUM AI, your AUM Sol Corp assistant. Ask me about our products, services, or request a demo." },
   ]);
   const scrollRef = useRef(null);
 
@@ -89,7 +89,7 @@ export default function Chatbot() {
                 <Sparkles className="h-4 w-4" />
               </span>
               <div>
-                <p className="font-display text-lg leading-none text-white">AUM Ai</p>
+                <p className="font-display text-lg leading-none text-white">AUM AI</p>
                 <p className="text-[11px] text-slate-400">AUM Sol Corp Assistant</p>
               </div>
             </div>
