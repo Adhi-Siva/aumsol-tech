@@ -55,7 +55,7 @@ export default function Chatbot() {
     } catch (e) {
       setMessages((m) => {
         const copy = [...m];
-        copy[copy.length - 1] = { role: "assistant", content: "Sorry, I couldn't connect. Please email r.hari@aumsolcorp.com." };
+        copy[copy.length - 1] = { role: "assistant", content: "Sorry, I couldn't connect. Please email hari.r@aumsolcorp.com." };
         return copy;
       });
     } finally {
@@ -89,7 +89,7 @@ export default function Chatbot() {
                 <Sparkles className="h-4 w-4" />
               </span>
               <div>
-                <p className="font-display text-lg leading-none text-white">Aum Ai</p>
+                <p className="font-display text-lg leading-none text-white">AUM Ai</p>
                 <p className="text-[11px] text-slate-400">AUM Sol Corp Assistant</p>
               </div>
             </div>
